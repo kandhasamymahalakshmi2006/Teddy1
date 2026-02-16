@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+    float result;
+
+    cout << "Enter first number: ";
+    cin >> a;
+
+    cout << "Enter second number: ";
+    cin >> b;
+
+    // Check to avoid division by zero
+    if (b != 0) {
+        result = (float)a / b;
+        cout << "Division result = " << result;
+    } else {
+        cout << "Division by zero is not allowed";
+    }
+
+    return 0;
+}
+first no - 10
+second no - 2
+Output-5
